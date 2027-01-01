@@ -434,8 +434,8 @@ github.com/uber/jaeger-lib v2.4.1+incompatible h1:td4jdvLcExb4cBISKIpHuGoVXh+dVK
 github.com/uber/jaeger-lib v2.4.1+incompatible/go.mod h1:ComeNDZlWwrWnDv8aPp0Ba6+uUTzImX/AauajbLI56U=
 github.com/urfave/cli/v3 v3.16.0 h1:aBdFTjfpSCKQOnaN1UcHrpru+3Eg28KQOsAO344CgFk=
 github.com/urfave/cli/v3 v3.16.0/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuzevnAdvo=
-github.com/vercel/terraform-provider-vercel/v5 v5.33.3 h1:RCTp+OBzoYsM+sR7zzChkWFFpUt94JZZlmFX77Tcqr8=
-github.com/vercel/terraform-provider-vercel/v5 v5.33.3/go.mod h1:tcNOdM2xhXL87E+KPv7V2T90ca7eEAEtsWKvP8jJCPw=
+github.com/vercel/terraform-provider-vercel/v5 v5.34.0 h1:6bykLa5S+teAcYerlv5MZF0wePauHj+8nSQVtyu5ocQ=
+github.com/vercel/terraform-provider-vercel/v5 v5.34.0/go.mod h1:tcNOdM2xhXL87E+KPv7V2T90ca7eEAEtsWKvP8jJCPw=
 github.com/vultr/govultr/v3 v3.35.1 h1:PlD5WVBDwNXfGt+lIoMdIpMIV0gk+XlyIOMFTm52amc=
 github.com/vultr/govultr/v3 v3.35.1/go.mod h1:2zyUw9yADQaGwKnwDesmIOlBNLrm7edsCfWHFJpWKf8=
 github.com/willpower232/go-namecheap v0.0.0-20260720171816-b13495139f3c h1:crbR1KcJIrVWMm1rNmKwrTFO8LwcC/O9J3ZSQK0Fwm0=
